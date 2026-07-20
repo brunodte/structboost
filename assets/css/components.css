@@ -28,7 +28,7 @@
 }
 
 .item-digital {
-  flex-grow: 1;
+  width: 100%;
   max-width: 38.4rem;
 }
 
@@ -90,4 +90,37 @@
 .card-post .text p {
   font-size: 1.6rem;
   color: var(--gray-600);
+}
+
+/* Medium screens */
+@media (max-width: 992px) {
+  .item-digital {
+    text-align: center;
+  }
+  .item-digital .icon {
+    margin: 0 auto 1.6rem;
+  }
+  .item-digital .info p br {
+    display: none;
+  }
+}
+
+/* Extra small screens */
+@media (max-width: 576px) {
+  .item-digital .info p {
+    max-width: 31.9rem;
+    font-size: 1.8rem;
+  }
+  .card-post {
+    padding: 1.6rem;
+  }
+  .card-post .image {
+    margin-bottom: 5.4rem;
+  }
+  .card-post .text h6 {
+    font-size: 1.8rem;
+  }
+  .card-post .text p {
+    font-size: 1.4rem;
+  }
 }

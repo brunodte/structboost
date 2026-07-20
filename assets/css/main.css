@@ -12,6 +12,10 @@ header .container {
   justify-content: space-between;
 }
 
+header .btn-mobile {
+  display: none;
+}
+
 header nav {
   display: flex;
   align-items: center;
@@ -96,6 +100,10 @@ header nav ul li a:hover {
 
 .s-hero .ilustra {
   padding: 0 1.6rem;
+}
+
+.s-hero .ilustra-mobile {
+  display: none;
 }
 
 .s-digital {
@@ -247,4 +255,219 @@ footer .copy {
 
 footer .copy strong {
   font-weight: 600;
+}
+
+/* Large screens */
+@media (max-width: 1200px) {
+  .s-digital {
+    padding-top: 6.8rem;
+  }
+  .s-digital ul {
+    gap: 3.2rem;
+    padding-bottom: 6.8rem;
+  }
+  .item-digital .info h6 {
+    font-size: 2rem;
+  }
+  .item-digital .info p {
+    font-size: 1.6rem;
+  }
+  .s-art-front {
+    padding: 6rem 0;
+  }
+  .s-art-front .cards {
+    gap: 1.6rem;
+  }
+  .s-art-front .cards .card-post:first-child,
+  .s-art-front .cards .card-post:nth-child(2) {
+    grid-column: span 3;
+  }
+  footer .main-area .right {
+    max-width: 66.2rem;
+  }
+}
+
+/* Medium screens */
+@media (max-width: 992px) {
+  .s-hero::after {
+    height: 13rem;
+  }
+  .s-digital ul {
+    align-items: center;
+    flex-direction: column;
+    gap: 3.2rem;
+  }
+  .s-art-front .title-text {
+    margin-bottom: 4rem;
+    flex-direction: column;
+    align-items: center;
+  }
+  .s-art-front .title-text .left {
+    text-align: center;
+    max-width: 100%;
+  }
+  .s-art-front .title-text .left p {
+    margin: 0.8rem auto 1.6rem;
+    max-width: 100%;
+  }
+  .s-art-front .title-text > p {
+    max-width: 100%;
+    text-align: center;
+  }
+  .s-art-front .cards {
+    grid-template-columns: 1fr;
+  }
+  .s-art-front .cards .card-post:first-child,
+  .s-art-front .cards .card-post:nth-child(2) {
+    grid-column: initial;
+  }
+  footer .main-area {
+    flex-direction: column;
+    gap: 4rem;
+  }
+  footer .main-area .left {
+    max-width: 100%;
+    text-align: center;
+  }
+  footer .main-area .left img {
+    margin: 0 auto;
+  }
+  footer .main-area .right {
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
+  }
+}
+
+/* Small screens */
+@media (max-width: 768px) {
+  header nav {
+    display: none;
+  }
+  header .btn-mobile {
+    display: block;
+  }
+  .s-hero {
+    padding-top: 6rem;
+  }
+  .s-hero .text h1 {
+    margin: 0 auto;
+    max-width: 49rem;
+  }
+  .s-hero .text h1::after {
+    left: 0;
+    bottom: -4px;
+    background-size: 100%;
+  }
+  .s-hero .text p {
+    max-width: 41.6rem;
+  }
+  .s-hero .text .arrow {
+    left: 2rem;
+    bottom: 3.7rem;
+    max-width: 60px;
+  }
+}
+
+/* Extra small screens */
+@media (max-width: 576px) {
+  header {
+    height: 7.2rem;
+  }
+  header .logo {
+    max-width: 16rem;
+  }
+  .s-hero {
+    padding-top: 8.8rem;
+  }
+  .s-hero h1 {
+    font-size: 4rem;
+  }
+  .s-hero .text h1::after {
+    bottom: -6px;
+  }
+  .s-hero .text p {
+    margin-top: 0.8rem;
+    margin-bottom: 2.4rem;
+    font-size: 1.6rem;
+  }
+  .s-hero .text .arrow {
+    display: none;
+  }
+  .s-hero .ilustra {
+    display: none;
+  }
+  .s-hero .ilustra-mobile {
+    display: block;
+  }
+  .s-hero::after {
+    height: 22rem;
+  }
+  .s-digital {
+    padding-top: 8rem;
+  }
+  .s-digital ul {
+    padding-bottom: 8rem;
+  }
+  .s-digital h3 {
+    font-size: 2.8rem;
+  }
+  .s-digital ul {
+    gap: 6.4rem;
+  }
+  .s-art-front {
+    padding: 8rem 0;
+  }
+  .s-art-front .title-text h3 {
+    margin: 0 auto;
+    max-width: 22.7rem;
+    font-size: 2.8rem;
+  }
+  .s-art-front .title-text .left p {
+    margin: 1.6rem auto 0;
+  }
+  .s-art-front .title-text p {
+    font-size: 1.6rem;
+    margin-top: 0.8rem;
+  }
+  .s-art-front .cards {
+    gap: 3.2rem;
+  }
+  .s-cta h2 {
+    font-size: 4rem;
+  }
+  footer .main-area {
+    padding-bottom: 4.8rem;
+  }
+  footer .main-area .right {
+    flex-direction: column;
+    align-items: center;
+    gap: 4.8rem;
+  }
+  footer .main-area .right .item-nav:last-child {
+    width: 100%;
+  }
+  footer .main-area .right .item-nav:last-child ul {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+  }
+  footer .main-area .right .item-nav:last-child ul li:not(:last-child) {
+    margin-bottom: 0;
+  }
+
+  footer .main-area .right .item-nav h6 {
+    text-align: center;
+  }
+  footer .main-area .right .item-nav ul:last-child {
+    display: flex;
+    width: 100%;
+  }
+  footer .main-area .right .item-nav ul li a {
+    justify-content: center;
+  }
+  footer .copy {
+    text-align: center;
+    font-size: 1.4rem;
+  }
 }
